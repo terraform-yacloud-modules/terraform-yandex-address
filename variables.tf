@@ -59,8 +59,8 @@ variable "zone_id" {
   default     = null
 
   validation {
-    condition     = var.zone_id == null || try(contains(["ru-central1-a", "ru-central1-b", "ru-central1-d"], var.zone_id), false)
-    error_message = "Zone must be one of: 'ru-central1-a', 'ru-central1-b', 'ru-central1-d'."
+    condition     = var.zone_id == null || try(contains(["ru-central1-a", "ru-central1-b", "ru-central1-d", "kz1-a"], var.zone_id), false)
+    error_message = "Zone must be one of: 'ru-central1-a', 'ru-central1-b', 'ru-central1-d', 'kz1-a'."
   }
 }
 
